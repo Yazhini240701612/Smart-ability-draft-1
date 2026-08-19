@@ -1,0 +1,10 @@
+{
+  "name": "kalvi-kal-foundation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node --check src/main.js && node --check scripts/serve.mjs && node scripts/smoke-test.mjs"
+  }
+}
